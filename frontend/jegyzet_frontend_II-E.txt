@@ -346,4 +346,99 @@ Adatok törlése:
 git config --global --unset user.name
 git config --global --unset user.email
 
+git add .
 git commit -m "Kész"
+
+
+Start > Hitel
+
+__Backend elérése__
+
+| Backend |------| Frontend |
+
+Backend beüzemelése
+Dolgozók nyilvántartása
+github.com/oktatapi/humerlar
+
+https://github.com/oktatapi/humerlar.git
+
+git clone https://github.com/oktatapi/humerlar.git
+
+Mappa:
+humerlar
+code .
+
+MySQL/Mariadb
+SQLite
+  Az adatbázis egy database/database.sqlite
+
+(
+  vendor
+  node_moudules
+)
+VSCode bővítmény:
+Sqlite3 Editor
+
+
+http://localhost:8000/
+
+http://localhost:8000/api/employees
+GET
+
+Insomnia, Postman, Resen
+
+Windows:
+npm install --global resen
+
+Linux
+sudo npm install --global resen
+
+res --version
+
+res get http://localhost:8000/api/employees
+res http://localhost:8000/api/employees
+res :8000/api/employees
+
+humerweb/
+ng new humerweb
+ng g c home-component
+ng g c about-component
+ng g c emplyoee-component
+
+Szolgáltatás (Service)
+(ng generate service employee-service)
+ng g s shared/employee-service
+
+(VSCode, VSCodium, Devin-desktop)
+
+JavaScript, TypeScript  - fetch()
+Angular - HttpClient
+
+_HttpClient_
+
+Regisztrálni kell
+
+app/app.config.ts
+
+Szolgáltatásban injektálni kell.
+(befecskendezni)
+
+(
+class Valami {
+  constructor(private http: HttpClient) {}
+}
+)
+
+inject()
+http = inject(HttpClient)
+
+Start > Hitel
+
+
+Legközelebb:
+  humerweb2
+    ruting
+    navigáicó
+    Employee F12
+
+
