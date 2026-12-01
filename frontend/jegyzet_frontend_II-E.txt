@@ -304,4 +304,46 @@ Legközelebb:
   https://szit.hu/doku.php?id=oktatas:web:feladatok:kliens#feladat_0112
   HttpClient
 
+====================
 
+2026-12-01
+
+szit.hu
+Oktatás > Web > Feladatok > Klines 
+Feladat 0112
+
+periodusos
+ng new periodusos
+
+ng g c home-component
+ng g c about-component
+ng g c element-component
+
+* git
+* angular
+* 3 komponens
+* útválasztás
+* navigáció
+* stílus (CSS, Bootstrap, más)
+* adatok megjelenítése táblázatban
+* működés
+
+Készítsen útválasztás (routing) app.routing.ts
+Navigáció app.html app.ts
+
+Stílus
+npm i bootstrap
+
+getbootstrap.com
+
+szit.hu/int
+
+Bemutatkozás:
+git config --global user.name "Erős István"
+git config --global user.email eros@valahol.lan
+
+Adatok törlése:
+git config --global --unset user.name
+git config --global --unset user.email
+
+git commit -m "Kész"
