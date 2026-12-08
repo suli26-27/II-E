@@ -246,8 +246,23 @@ Bekérős
 
 Feladat 0318
 
+mainScene.fxml
+primary.fxml
+
+Újrakzedés, törlés:
+.git/
+
+git init
+git add .
+git config --local user.name "Erős István"
+git config --local user.email eros@valahol.lan
+
+com.example.MainController
+
+szit.hu/int
 
 
+Start > Hitel
 
 
 
