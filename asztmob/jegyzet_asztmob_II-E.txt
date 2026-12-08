@@ -276,6 +276,18 @@ git clone https://github.com/suli26-27/iie_aral.git
 
 git remote remove origin
 
+Store.java
+  readContent()
+  writeTour()
+
+File
+Scanner
+
+Legközelebb:
+  osztályozott dolgozatok
+  aral projekt folytatása
+    A combobox már fel van töltve.
+    Fájlbaírás jön.
 
 
 
