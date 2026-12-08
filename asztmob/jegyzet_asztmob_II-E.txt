@@ -228,5 +228,37 @@ Legközelebb:
 
 2026-12-03
 
+====================
+
+2026-12-08
+
+Terv:
+  Gyakorlás dolgoza
+  Java fájlkezelés és GUI
+
+__Dolgozat__
+
+Bekéréső feladat
+
+szit.hu
+Oktatás > Programozás > Feladatok > Általános
+Bekérős
+
+Feladat 0318
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
