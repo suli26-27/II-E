@@ -264,6 +264,11 @@ szit.hu/int
 
 Start > Hitel
 
+Feladat 1020
+legördülő listaboz
+jelölő négyzet
+fájlkezelés
+
 
 
 
