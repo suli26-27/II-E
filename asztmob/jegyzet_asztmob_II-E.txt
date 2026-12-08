@@ -270,6 +270,12 @@ jelölő négyzet
 fájlkezelés
 
 
+Projekt neve:
+aral
+git clone https://github.com/suli26-27/iie_aral.git
+
+git remote remove origin
+
 
 
 
