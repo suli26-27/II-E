@@ -289,6 +289,22 @@ Legközelebb:
     A combobox már fel van töltve.
     Fájlbaírás jön.
 
+===================
+
+2026-12-10
+
+Terv:
+  git clone https://github.com/suli26-27/iie_aral.git
+
+__Dolgozat tapasztalatok__
+
+Volt aki, JavaFX-ben oldotta meg. (Neki legközelebb konzolos)
+Kisbetűs fájlnév gula.java
+Van aki feleslegesen felülírta a hashCode() és a equals() metódust.
+A számítás beletette a hasCode-ba.
+
+
+
 
 
 
