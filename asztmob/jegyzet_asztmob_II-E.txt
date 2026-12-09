@@ -301,7 +301,7 @@ __Dolgozat tapasztalatok__
 Volt aki, JavaFX-ben oldotta meg. (Neki legközelebb konzolos)
 Kisbetűs fájlnév gula.java
 Van aki feleslegesen felülírta a hashCode() és a equals() metódust.
-A számítás beletette a hasCode-ba.
+  A számítás beletette a hasCode-ba.
 
 
 
