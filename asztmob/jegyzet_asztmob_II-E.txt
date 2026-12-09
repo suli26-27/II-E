@@ -295,6 +295,8 @@ Legközelebb:
 
 Terv:
   git clone https://github.com/suli26-27/iie_aral.git
+  Dolgozatra gyakorlás
+  Frontend dolgozatra is (REST API, Read Creat művelet)
 
 __Dolgozat tapasztalatok__
 
