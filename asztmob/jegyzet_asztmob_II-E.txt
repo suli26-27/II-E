@@ -333,7 +333,15 @@ export const routes: Routes = [
     { path: 'employee', component: EmployeeComponent},
 ];
 
+szit.hu/int
 
+git remote remove origin
+
+Frontend dolgozat 2-höz minta:
+https://github.com/suli26-27/iie_humerweb2
+
+Frontend dolgozat 3-hoz minta:
+https://github.com/suli26-27/iie_humerweb3
 
 
 
