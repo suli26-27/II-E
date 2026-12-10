@@ -314,6 +314,19 @@ Gula.java
 
 https://github.com/suli26-27/iie_employeetable.git
 
+__Gyakorlás Frontend 2 dolgozatra__
+
+Backend
+https://github.com/oktatapi/humerlar.git
+
+Frontend
+https://github.com/suli26-27/iie_humerweb2
+
+CMD:
+git clone https://github.com/oktatapi/humerlar.git
+git clone https://github.com/suli26-27/iie_humerweb2
+
+
 
 
 
