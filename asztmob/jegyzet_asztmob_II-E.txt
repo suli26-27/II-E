@@ -326,7 +326,12 @@ CMD:
 git clone https://github.com/oktatapi/humerlar.git
 git clone https://github.com/suli26-27/iie_humerweb2
 
-
+export const routes: Routes = [
+    { path: '', component: HomeComponent},
+    { path: 'home', component: HomeComponent},
+    { path: 'about', component: AboutComponent},
+    { path: 'employee', component: EmployeeComponent},
+];
 
 
 
