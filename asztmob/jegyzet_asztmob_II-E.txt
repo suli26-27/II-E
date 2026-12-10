@@ -342,13 +342,25 @@ https://github.com/suli26-27/iie_humerweb2
 
 Frontend dolgozat 3-hoz minta:
 https://github.com/suli26-27/iie_humerweb3
+(Dolgozó hozzáadása)
 
 
+HTTP metódus
+GET, POST, PUT, DELETE
+CRUD
+Create Read Update Delete
+
+HttpClient
+get(), post(), put(), delete()
+
+Bootstrap modális ablak
+  CSS, JavaScript
 
 
-
-
-
+Legközelebb:
+  be kell fejezni:
+  https://github.com/suli26-27/iie_humerweb3.git
+  Még két űrlap-elem kell, és meghívjuk a service-t.
 
 
 
