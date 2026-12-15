@@ -420,7 +420,13 @@ git clone https://github.com/suli26-27/iie_aral.git
 
 Feladat 1020
 
+túra leírása:8:igen:igen:igen:nem
 
+aral kész
+
+Legközelebb
+  Asztali: ötös lottó
+  Frontend: Update művelet
 
 
 
