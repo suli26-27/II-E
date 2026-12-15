@@ -305,9 +305,6 @@ Kisbetűs fájlnév gula.java
 Van aki feleslegesen felülírta a hashCode() és a equals() metódust.
   A számítás beletette a hasCode-ba.
 
-====================
-
-2026-12-10
 
 Gula.java  
   class Gula{}
@@ -361,6 +358,8 @@ Legközelebb:
   be kell fejezni:
   https://github.com/suli26-27/iie_humerweb3.git
   Még két űrlap-elem kell, és meghívjuk a service-t.
+  És az aral projekt.
+
 
 
 
