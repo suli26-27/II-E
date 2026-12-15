@@ -360,6 +360,14 @@ Legközelebb:
   Még két űrlap-elem kell, és meghívjuk a service-t.
   És az aral projekt.
 
+====================
+
+2026-12-15
+
+iie_humerweb3-t befejezzük (Frontend; kevés van)
+iie_aral folytatása (Asztali)
+
+
 
 
 
