@@ -364,8 +364,64 @@ Legközelebb:
 
 2026-12-15
 
-iie_humerweb3-t befejezzük (Frontend; kevés van)
-iie_aral folytatása (Asztali)
+Terv:
+  iie_humerweb3-t befejezzük (Frontend; kevés van)
+  iie_aral folytatása (Asztali)
+
+__Frontendes feladat befejezése__
+
+https://github.com/oktatapi/humerlar.git
+https://github.com/suli26-27/iie_humerweb3.git
+
+Backend beüzemelése:
+git clone https://github.com/oktatapi/humerlar.git
+
+Win     Linux
+cd      cd
+dir     ls
+type    cat
+more    more, less
+
+res parancs telepítése:
+npm install --global resen
+res --version
+REST API kliens program, mint a Insomnia
+A res parancs használata:
+res :8000/api/employees
+(HTTPie http
+sudo apt install httpie)
+
+Frontend beüzemelése
+git clone https://github.com/suli26-27/iie_humerweb3.git
+
+ng serve --open
+ng serve
+
+ng s -o
+ng s
+
+npm start
+
+Read, Create
+
+Csüt. Update, Delete
+
+Hitel
+
+git config --local user.name
+
+__Asztali alkalmazás__
+
+iie_aral folytatása
+
+https://github.com/suli26-27/iie_aral.git
+
+git clone https://github.com/suli26-27/iie_aral.git
+
+Feladat 1020
+
+
+
 
 
 
