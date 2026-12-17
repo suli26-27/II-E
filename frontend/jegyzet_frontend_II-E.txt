@@ -454,9 +454,65 @@ Nem volt mentve.
 Terv:
   https://github.com/suli26-27/iie_humerweb3.git
   Átnevezzük pl. empregisterweb, empreg, empregweb
-  Update és Delete művelet
+  Update és Delete művelet, Azonosítás
 
 __Frontend Update és Delete művelet__
+
+https://github.com/suli26-27/iie_humerweb3.git
+https://github.com/oktatapi/humerlar.git
+
+
+git branch 
+git checkout
+  Fájlok visszaállítás
+  Branch-ek közötti váltás
+  2019 Git 2.x
+  
+git switch 
+git restore
+
+Melyik paranccsal lehet branch-et váltani
+checkout
+switch
+valam1
+valam2
+
+valami3
+switch
+valam1
+valam2
+
+
+iie_empregweb
+
+git remote remove origin
+git remote add origin https://github.com/suli26-27/iie_empregweb.git
+
+git config --local user.name
+
+npm i
+npm start                 ng serve    ng serve --open   ng s -o
+git branch dev-update
+git switch dev-update
+
+_Update_
+
+/api/employees/35
+
+getbootstrap.com
+icons
+
+npm i bootstrap-icons
+
+git switch dev-update
+git merge master
+
+Legközelebb:
+  https://github.com/suli26-27/iie_empregweb.git
+  dev-update
+  employee komponensben az Update művelethez Alert
+  beolvasztjuk a master ágba.
+  azonosítás
 
 
 
