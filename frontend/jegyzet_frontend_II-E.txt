@@ -441,4 +441,19 @@ Legközelebb:
     navigáicó
     Employee F12
 
+=====================
+
+2026-12-08
+
+Nem volt mentve.
+
+=====================
+
+2026-12-08
+
+Terv:
+  https://github.com/suli26-27/iie_humerweb3.git
+  Átnevezzük pl. empregisterweb, empreg, empregweb
+  Update és Delete művelet
+
 
