@@ -449,11 +449,14 @@ Nem volt mentve.
 
 =====================
 
-2026-12-08
+2026-12-17
 
 Terv:
   https://github.com/suli26-27/iie_humerweb3.git
   Átnevezzük pl. empregisterweb, empreg, empregweb
   Update és Delete művelet
+
+__Frontend Update és Delete művelet__
+
 
 
